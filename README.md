@@ -19,6 +19,8 @@
   <img src="https://img.shields.io/badge/Spring%20AI-2.0-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
 </p>
 
+> 📌 **项目说明**：SageRAG 是基于开源项目 [Ragent AI](https://github.com/nageoffer/ragent)（Apache-2.0 协议）二次开发并正式更名的企业级 Agentic RAG 平台。本仓库保留原作者 LICENSE 与版权声明，感谢[拿个offer社群](https://nageoffer.com)的杰出工作。本项目在原作者基础上持续进行二次开发与功能优化。
+
 ## 🚀 什么是 SageRAG？
 
 Ragent 是一个面向 Agentic RAG 演进的企业级 RAG 平台，覆盖从文档入库到智能问答的完整链路。
